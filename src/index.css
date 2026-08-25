@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+@theme {
+  --font-sans: "Chakra Petch", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-primary: #ffffff;
+  --color-accent: #d1ff66;
+  --color-base: #001a24;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-mono);
+    background-color: var(--color-base);
+    color: var(--color-primary);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-sans);
+  }
+}
